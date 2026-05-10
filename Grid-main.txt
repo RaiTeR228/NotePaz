@@ -1,0 +1,23 @@
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+    
+            <!-- Menu Bar -->
+            <Menu Grid.Row="0">
+                <MenuItem Header="_File">
+                    <MenuItem Header="_New" Click="NewNote_Click"/>
+                    <MenuItem Header="_Open" Click="OpenNote_Click"/>
+                    <MenuItem Header="_Save" Click="SaveNote_Click"/>
+                    <Separator/>
+                    <MenuItem Header="_Exit" Click="Exit_Click"/>
+                </MenuItem>
+                <MenuItem Header="_Edit">
+                    <MenuItem Header="_Cut" Command="ApplicationCommands.Cut"/>
+                    <MenuItem Header="_Copy" Command="ApplicationCommands.Copy"/>
+                    <MenuItem Header="_Paste" Command="ApplicationCommands.Paste"/>
+                </MenuItem>
+            </Menu>
+    
+            <!-- Note Content Area -->
+        <TextBox Grid.Row="1" Name="NoteContent" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"/>
